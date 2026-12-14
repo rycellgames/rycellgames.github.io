@@ -1,6 +1,6 @@
 import { getGamesList } from "@/lib/games/logic/list";
 import { GridCard} from "@/lib/games/cards/gridCard";
-import popular from "../popular";
+import popular from "@/app/popular";
 import { SplitBannerAds } from "@/lib/components/advertisements";
 
 const gamesList = getGamesList()

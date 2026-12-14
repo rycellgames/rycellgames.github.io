@@ -1,0 +1,382 @@
+[
+  {
+    "url": "http://localhost:3000/games/tiny%20fishing",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/games/tiny-fishing",
+    "displayText": "Tiny fishing"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/1/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/bloxors/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/worldshardestgame/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/riddleschool/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/riddleschool3/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/riddleschool4/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/riddleschool2/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/ovo/index.html"
+  },
+  {
+    "url": "http://localhost:3000/games/ball%20game",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/games/helixjump",
+    "displayText": "Ball game"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/riddleschool5/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/adanceoffireandice/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/10minutestilldawn/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/boxingrandom/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/hextris/cordova.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/hextris/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/scripts/game.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/police-traffic/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/basketrandom/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/promo/promo.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/police-traffic/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/drifthunters/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/adventuredrivers/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/badicecream/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/badicecream2/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/js/prefixfree.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/doodlejump/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/scripts/game.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/drift-king/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/scripts/game.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/drift-rider/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/scripts/game.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/highway-racer-pro/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/scripts/game.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/stunt-rider/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/promo/promo.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/drift-king/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/promo/promo.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/drift-rider/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/promo/promo.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/highway-racer-pro/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/promo/promo.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/stunt-rider/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/crossyroad/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/run2/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/run/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/motox3m-pool/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/motox3m-spooky/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/basketbros/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/fruitninja/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/helixjump/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/adrenalinechallenge/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/amazing-rope-police/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/slitherio/offline.appcache",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/slitherio/index.html"
+  },
+  {
+    "url": "http://localhost:3000/assets/gopherkartlogo.png",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/gopherkart/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/racer/v2.curves.html",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/racer/index.html",
+    "displayText": "curves"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/racer/v1.straight.html",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/racer/index.html",
+    "displayText": "straight"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/racer/v3.hills.html",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/racer/index.html",
+    "displayText": "hills"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/racer/v4.final.html",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/racer/index.html",
+    "displayText": "final"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/wordle/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/all.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/slope2/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/worldshardestgame2/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/basketbros/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/basketbros/index.html"
+  },
+  {
+    "url": "http://localhost:3000/js/main.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/vex7/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/retrohaunt/levels.png",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/retrohaunt/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/tunnelrush/style/favicon.ico",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/tunnelrush/index.html"
+  },
+  {
+    "url": "http://localhost:3000/media/graphics/misc/favicon.ico",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/driftboss/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/wordle/favicons/speedle-logo192.png",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/wordle/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/friendlyfire/manifest.webmanifest",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/friendlyfire/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/crazycattle3d/index.png",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/crazycattle3d/index.html"
+  },
+  {
+    "url": "http://localhost:3000/adinLoader.js",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/tunnelrush/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/cookieclicker/beta",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/cookieclicker/index.html",
+    "displayText": "Try the beta!"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/wordle/favicons/speedle-favicon.png",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/wordle/index.html"
+  },
+  {
+    "url": "http://localhost:3000/raw/games/",
+    "status": 404,
+    "state": "BROKEN",
+    "parent": "http://localhost:3000/raw/games/cookieclicker/index.html",
+    "displayText": "Live version"
+  }
+]
