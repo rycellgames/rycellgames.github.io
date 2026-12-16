@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 
 const FEEDBACK_TOPICS = [
@@ -10,6 +10,19 @@ const FEEDBACK_TOPICS = [
   "Bug Report",
   "Performance",
 ] as const;
+
+async function getPublicIP() {
+  try {
+    const response = await fetch("https://api.ipify.org?format=json");
+    const data = await response.json();
+    console.log("User IP:", data.ip);
+    return data.ip as string;
+  } catch (error) {
+    console.error("Error fetching IP:", error);
+  }
+}
+
+getPublicIP();
 
 const VISIT_FREQUENCIES = [
   "Daily",
@@ -37,14 +50,16 @@ const RATING_SLIDERS: ReadonlyArray<{
   {
     key: "designRating",
     label: "Site Design & Layout",
-    description: "How would you rate the look, layout, and ease of finding games?",
+    description:
+      "How would you rate the look, layout, and ease of finding games?",
     lowLabel: "Needs work",
     highLabel: "Love it",
   },
   {
     key: "gameSelectionRating",
     label: "Games & Performance",
-    description: "How satisfied are you with the game library, loading speed, and playability?",
+    description:
+      "How satisfied are you with the game library, loading speed, and playability?",
     lowLabel: "Frustrating",
     highLabel: "Smooth",
   },
@@ -62,6 +77,7 @@ type FeedbackFormData = {
   gameSelectionRating: number;
   movedAwayOrGamesWanted: string;
   message: string;
+  ip: string;
 };
 
 const INITIAL_FORM_DATA: FeedbackFormData = {
@@ -74,6 +90,7 @@ const INITIAL_FORM_DATA: FeedbackFormData = {
   gameSelectionRating: 5,
   movedAwayOrGamesWanted: "",
   message: "",
+  ip: "",
 };
 
 const INPUT_CLASS =
@@ -81,19 +98,28 @@ const INPUT_CLASS =
 
 export default function FeedbackSurveyPage() {
   const [formData, setFormData] = useState<FeedbackFormData>(INITIAL_FORM_DATA);
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [status, setStatus] = useState<
+    "idle" | "sending" | "success" | "error"
+  >("idle");
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setStatus("sending");
 
     try {
+      const ip = await getPublicIP();
+      const submission = {
+        ...formData, ip: ip || '6.7.6.7'
+      }
+      console.log(submission)
+
+
       const response = await fetch(
-        "https://forms-zero.jackson.md/api/forms/rycell-games-feedback/submissions",
+        "https://forms-zero.jackson.md/api/forms/rycell-production-form/submissions",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(formData),
+          body: JSON.stringify(submission),
         },
       );
 
@@ -123,8 +149,9 @@ export default function FeedbackSurveyPage() {
             <span className="text-[#6200ff]">RYCELL</span> GAMES Feedback
           </h1>
           <p className="max-w-175 text-main-400">
-            Have suggestions, spotted a bug, or want to tell us how we can make Rycell Games better?
-            Fill out the quick survey below — every response helps us improve.
+            Have suggestions, spotted a bug, or want to tell us how we can make
+            Rycell Games better? Fill out the quick survey below — every
+            response helps us improve.
           </p>
         </div>
 
@@ -138,7 +165,10 @@ export default function FeedbackSurveyPage() {
 
           <div className="grid grid-cols-2 not-md:grid-cols-1 gap-4">
             <div className="flex flex-col gap-2">
-              <label htmlFor="feedback-name" className="text-sm font-medium text-main-200">
+              <label
+                htmlFor="feedback-name"
+                className="text-sm font-medium text-main-200"
+              >
                 Name or Username
               </label>
               <input
@@ -147,12 +177,17 @@ export default function FeedbackSurveyPage() {
                 placeholder="Your name or nickname (optional)"
                 className={INPUT_CLASS}
                 value={formData.name}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                onChange={(e) =>
+                  setFormData({ ...formData, name: e.target.value })
+                }
               />
             </div>
 
             <div className="flex flex-col gap-2">
-              <label htmlFor="feedback-email" className="text-sm font-medium text-main-200">
+              <label
+                htmlFor="feedback-email"
+                className="text-sm font-medium text-main-200"
+              >
                 Email Address
               </label>
               <input
@@ -161,7 +196,9 @@ export default function FeedbackSurveyPage() {
                 placeholder="you@example.com (optional)"
                 className={INPUT_CLASS}
                 value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                onChange={(e) =>
+                  setFormData({ ...formData, email: e.target.value })
+                }
               />
             </div>
           </div>
@@ -178,7 +215,9 @@ export default function FeedbackSurveyPage() {
                     <button
                       key={topic}
                       type="button"
-                      onClick={() => setFormData({ ...formData, feedbackType: topic })}
+                      onClick={() =>
+                        setFormData({ ...formData, feedbackType: topic })
+                      }
                       className={`px-3 py-1.5 rounded-lg text-sm transition-colors cursor-pointer ${
                         selected
                           ? "bg-[#6200ff] text-white font-medium"
@@ -193,7 +232,10 @@ export default function FeedbackSurveyPage() {
             </div>
 
             <div className="flex flex-col gap-2">
-              <label htmlFor="visit-frequency" className="text-sm font-medium text-main-200">
+              <label
+                htmlFor="visit-frequency"
+                className="text-sm font-medium text-main-200"
+              >
                 How often do you play on Rycell Games?
               </label>
               <select
@@ -203,12 +245,17 @@ export default function FeedbackSurveyPage() {
                 onChange={(e) =>
                   setFormData({
                     ...formData,
-                    visitFrequency: e.target.value as FeedbackFormData["visitFrequency"],
+                    visitFrequency: e.target
+                      .value as FeedbackFormData["visitFrequency"],
                   })
                 }
               >
                 {VISIT_FREQUENCIES.map((freq) => (
-                  <option key={freq} value={freq} className="bg-main-900 text-white">
+                  <option
+                    key={freq}
+                    value={freq}
+                    className="bg-main-900 text-white"
+                  >
                     {freq}
                   </option>
                 ))}
@@ -219,7 +266,9 @@ export default function FeedbackSurveyPage() {
 
         <section className="flex flex-col gap-4">
           <div>
-            <h2 className="text-xl font-semibold text-main-100">Rate Your Experience</h2>
+            <h2 className="text-xl font-semibold text-main-100">
+              Rate Your Experience
+            </h2>
             <p className="text-sm text-main-400">
               Use the 1–10 sliders below to rate how Rycell Games feels to you.
             </p>
@@ -235,7 +284,9 @@ export default function FeedbackSurveyPage() {
                 lowLabel={slider.lowLabel}
                 highLabel={slider.highLabel}
                 value={formData[slider.key]}
-                onChange={(val) => setFormData({ ...formData, [slider.key]: val })}
+                onChange={(val) =>
+                  setFormData({ ...formData, [slider.key]: val })
+                }
               />
             ))}
           </div>
@@ -243,16 +294,22 @@ export default function FeedbackSurveyPage() {
 
         <section className="flex flex-col gap-5">
           <div>
-            <h2 className="text-xl font-semibold text-main-100">Tell Us More</h2>
+            <h2 className="text-xl font-semibold text-main-100">
+              Tell Us More
+            </h2>
             <p className="text-sm text-main-400">
-              Share game requests, why you switched sites, or anything else on your mind.
+              Share game requests, why you switched sites, or anything else on
+              your mind.
             </p>
           </div>
 
           <div className="flex flex-col gap-2">
-            <label htmlFor="moved-away-box" className="text-sm font-medium text-main-100">
-              If you moved away from Rycell Games, where did you move to and why? If there are any
-              games you want, put it in this box.
+            <label
+              htmlFor="moved-away-box"
+              className="text-sm font-medium text-main-100"
+            >
+              If you moved away from Rycell Games, where did you move to and
+              why? If there are any games you want, put it in this box.
             </label>
             <textarea
               id="moved-away-box"
@@ -261,13 +318,19 @@ export default function FeedbackSurveyPage() {
               className={`${INPUT_CLASS} resize-y min-h-28`}
               value={formData.movedAwayOrGamesWanted}
               onChange={(e) =>
-                setFormData({ ...formData, movedAwayOrGamesWanted: e.target.value })
+                setFormData({
+                  ...formData,
+                  movedAwayOrGamesWanted: e.target.value,
+                })
               }
             />
           </div>
 
           <div className="flex flex-col gap-2">
-            <label htmlFor="feedback-message" className="text-sm font-medium text-main-200">
+            <label
+              htmlFor="feedback-message"
+              className="text-sm font-medium text-main-200"
+            >
               Additional Feedback, Bugs, or Suggestions
             </label>
             <textarea
@@ -276,7 +339,9 @@ export default function FeedbackSurveyPage() {
               placeholder="Anything else you'd like to share about the site, features, or broken games..."
               className={`${INPUT_CLASS} resize-y min-h-28`}
               value={formData.message}
-              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+              onChange={(e) =>
+                setFormData({ ...formData, message: e.target.value })
+              }
             />
           </div>
         </section>
@@ -284,7 +349,9 @@ export default function FeedbackSurveyPage() {
         {status === "success" && (
           <div className="flex items-center gap-3 rounded-xl p-4 text-sm bg-emerald-950/60 text-emerald-300 border border-emerald-500/30">
             <CheckCircle2 className="w-5 h-5 shrink-0" />
-            <span>Thanks for your feedback! Your response has been submitted.</span>
+            <span>
+              Thanks for your feedback! Your response has been submitted.
+            </span>
           </div>
         )}
 
@@ -305,7 +372,9 @@ export default function FeedbackSurveyPage() {
             className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#6200ff] hover:bg-[#731aff] text-white font-semibold transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             <Send className="w-4 h-4" />
-            <span>{status === "sending" ? "Sending..." : "Submit Feedback"}</span>
+            <span>
+              {status === "sending" ? "Sending..." : "Submit Feedback"}
+            </span>
           </button>
         </div>
       </form>
