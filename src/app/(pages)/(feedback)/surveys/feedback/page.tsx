@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
+import Image from "next/image";
 import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 
 const FEEDBACK_TOPICS = [
@@ -145,8 +146,17 @@ export default function FeedbackSurveyPage() {
           <p className="text-sm font-semibold uppercase tracking-wider text-purple-400">
             Community Survey
           </p>
-          <h1 className="text-4xl not-md:text-3xl font-bold text-white">
-            <span className="text-[#6200ff]">RYCELL</span> GAMES Feedback
+          <h1 className="flex items-center gap-3 text-4xl not-md:text-3xl font-bold text-white">
+            <Image
+              src="/static/images/brand/logo.png"
+              alt="Rycell Games"
+              width={56}
+              height={56}
+              className="h-14 w-14 shrink-0 rounded-xl"
+            />
+            <span>
+              <span className="text-[#6200ff]">RYCELL</span> GAMES Feedback
+            </span>
           </h1>
           <p className="max-w-175 text-main-400">
             Have suggestions, spotted a bug, or want to tell us how we can make
@@ -364,7 +374,7 @@ export default function FeedbackSurveyPage() {
 
         <div className="flex flex-row not-md:flex-col items-center not-md:items-stretch justify-between gap-4 pt-2 border-t border-main-600/25">
           <p className="text-sm text-main-400">
-            Responses go directly to the Rycell Games team.
+            By submitting this form, you agree to the Rycell Games's <a className="font-bold" target="_blank" href="/privacy">Privacy Policy</a>
           </p>
           <button
             type="submit"
