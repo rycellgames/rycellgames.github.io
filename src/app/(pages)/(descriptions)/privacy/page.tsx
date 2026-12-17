@@ -3,7 +3,7 @@ export default function privacy() {
         <title>Privacy | Rycell Games</title>
         <div className="max-w-200 flex flex-col gap-5">
             <h1 id="our-privacy-policy" className="text-5xl">Our Privacy Policy</h1>
-            <p><strong>Effective Date:</strong> 13/01/26</p>
+            <p><strong>Effective Date:</strong> 17/12/26</p>
             <span id="effective-date" data-iso="2026-01-13" aria-hidden="true"></span>
             <script dangerouslySetInnerHTML={{
                 __html: `
@@ -30,7 +30,7 @@ export default function privacy() {
                 this site.</p>
 
             <h3 id="information-we-collect" className="text-3xl">1. Information We Collect</h3>
-            <p>We do not collect personally identifiable information directly. However, we use third-party services that
+            <p>We do not collect personally identifiable information directly. However, we use first & third-party services that
                 collect technical data, including:</p>
             <h4 id="a.-google-analytics" className="text-xl font-semibold">
                 a. Google Analytics
@@ -68,6 +68,7 @@ export default function privacy() {
                 </li>
             </ul>
 
+
             <h4 id="b.-cloudflare-web-analytics" className="text-xl">b. Cloudflare Web Analytics</h4>
             <p>Cloudflare collects non-personally identifiable technical data such as:</p>
             <ul>
@@ -94,6 +95,23 @@ export default function privacy() {
                         out at <a href="https://adssettings.google.com/">Google Ads Settings</a>.</p>
                 </li>
             </ul>
+
+            <h4 id="d.-forms" className="text-xl font-semibold">
+                d. Custom Forms
+            </h4>
+
+            <p>
+                            We use a custom forms server to take feedback. We use technical details to prevent spam. These include:
+            </p>
+
+            <ul>
+                <li>
+                    <p>
+                        <strong>IP addresses</strong> (used to avoid spam and blacklist subject users that may cause harm to our services)
+                    </p>
+                </li>
+            </ul>
+
 
             <h3 id="third-party-games-and-content" className="text-3xl">2. Third-Party Games and Content</h3>
             <p>Some games or features may come from third-party providers. We cannot guarantee that these providers

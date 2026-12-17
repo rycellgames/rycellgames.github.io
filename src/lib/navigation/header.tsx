@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Gamepad, InfoIcon, Mail, Search, Gamepad2, Puzzle, CarFront, BookIcon, Code } from 'lucide-react'
+import { Gamepad, InfoIcon, Mail, Search, Gamepad2, Puzzle, CarFront,  Code, SquareText } from 'lucide-react'
 
 export default function Header() { // really just a sidebar
     return (
@@ -86,6 +86,14 @@ export default function Header() { // really just a sidebar
                                 <Mail />
                             </span>
                             <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">Contact</span>
+                        </Link>
+                    </li>
+                    <li>
+                        <Link href="/surveys/feedback" className="flex items-center gap-3 py-2 px-2 rounded hover:bg-main-600 transition-colors">
+                            <span className="material-icons text-white">
+                                <SquareText />
+                            </span>
+                            <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">Feedback</span>
                         </Link>
                     </li>
                     {
